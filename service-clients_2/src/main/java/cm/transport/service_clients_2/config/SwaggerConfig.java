@@ -27,6 +27,7 @@ import java.util.List;
         scheme = "bearer",                          // Schéma HTTP : bearer
         description = "Coller le token JWT obtenu après /api/auth/login. Format : eyJhbGci..."
 )
+ //Classe principale
 public class SwaggerConfig {
 
     @Bean
